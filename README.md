@@ -14,6 +14,7 @@ Automated Windows 11 security hardening using PowerShell, with before-and-after 
 ### Completed Remediations
 
 - [WN11-AC-000015 — Account Lockout Counter Reset](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-AC-000015)
+- [WN11-AU-000570 — Account Lockout Counter Reset](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-AU-000570)
 
 ### Project Repository
 
