@@ -7,6 +7,18 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 - **[Vulnerability Management Program Implementation](https://github.com/Heera-V/Vulnerability-Management-Program/tree/main)**
 
+
+## 🛡️ DISA STIG Remediation & Windows Hardening
+Automated Windows 11 security hardening using PowerShell, with before-and-after compliance verification through Tenable Vulnerability Management.
+
+### Completed Remediations
+
+- [WN11-AC-000015 — Account Lockout Counter Reset](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-AC-000015)
+
+### Project Repository
+
+- [Windows 11 DISA STIG Remediation — PowerShell & Tenable](https://github.com/Heera-V/DISA-STIG-Remediation)
+
 ## 🚨 Threat Hunting and Security Operations
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/Heera-V/threat-hunting-scenario-tor)**
