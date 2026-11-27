@@ -16,7 +16,9 @@ Automated Windows 11 security hardening using PowerShell, with before-and-after 
 - [WN11-AC-000015 — Account Lockout Counter Reset](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-AC-000015)
 - [WN11-AU-000570 — Audit Detailed File Share Failures](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-AU-000570)
 - [WN11-AU-000054 — Audit Account Lockout Failures](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-AU-000054)
-- [WN11-CC-000275 — Do Not Allow Drive Redirection](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-CC-000275)
+- [WN11-CC-000275 — Do Not Allow Drive Redirection](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-CC-000275)  
+- [WN11-CC-000066 — Include Command Line in Process Creation Events](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-CC-000066)
+
 
 ### Project Repository
 
