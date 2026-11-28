@@ -20,6 +20,7 @@ Automated Windows 11 security hardening using PowerShell, with before-and-after 
 - [WN11-CC-000066 — Include Command Line in Process Creation Events](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-CC-000066)
 - [WN11-CC-000330 — Disable WinRM Client Basic Authentication](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-CC-000330)
 - [WN11-CC-000315 — Disable Windows Installer Elevated Privileges](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-CC-000315)
+- [WN11-CC-000205 — Configure Windows Diagnostic Data Collection](https://github.com/Heera-V/DISA-STIG-Remediation/tree/main/WN11-CC-000205)
 
 
 ### Project Repository
