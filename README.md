@@ -31,6 +31,9 @@ Automated Windows 11 security hardening using PowerShell, with before-and-after 
 
 ## 🚨 Threat Hunting and Security Operations
 
+- **[Operation IronSpine — LiteLLM Supply Chain Threat Hunt](https://github.com/Heera-V/IronSpine-LiteLLM-Supply-Chain-Threat-Hunt)**
+  - Simulated end-to-end investigation using Microsoft Defender, Sentinel and KQL, covering supply chain compromise, credential access, persistence, suspected exfiltration and database reconnaissance. Includes 48 evidence screenshots, reusable queries, MITRE ATT&CK mappings and remediation recommendations.
+
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/Heera-V/threat-hunting-scenario-tor)**
 
 ## 📜YARA-L Rules for detection
