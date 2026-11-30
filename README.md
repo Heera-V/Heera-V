@@ -3,6 +3,34 @@
 I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
 
 
+## 🎓 Professional Certifications
+
+| Certification | Verification |
+| --- | --- |
+| Microsoft Certified: Identity and Access Administrator Associate (SC-300) | [Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/VermaHeera-9475/F7C5B38F932CC154?sharingId=6E962777B09C4EC7) |
+| CompTIA Security+ | [Verify credential](https://cp.certmetrics.com/comptia/en/public/verify/credential/HJ3TH7LQW2E1YE12) |
+| CompTIA Network+ | [Verify credential](https://cp.certmetrics.com/comptia/en/public/verify/credential/8TN5CY0S7N412M4J) |
+| CompTIA A+ | [Verify credential](https://cp.certmetrics.com/comptia/en/public/verify/credential/5VZB0SFTNN14Q5CE) |
+
+## 💼 Cybersecurity Internship
+
+**Log(N) Pacific — I.T. Course Internship Program** · November 2026
+
+Hands-on cybersecurity training in vulnerability management, Windows security hardening, PowerShell automation and threat hunting.
+
+<details>
+<summary>View Certificate of Completion</summary>
+
+<img src="./Certificates/LogN-Pacific-Internship.png" alt="Log(N) Pacific internship certificate of completion" width="650">
+
+</details>
+
+**Practical projects:**
+
+- [Vulnerability Management Program Implementation](https://github.com/Heera-V/Vulnerability-Management-Program)
+- [Windows 11 DISA STIG Remediation — 10 documented remediations](https://github.com/Heera-V/DISA-STIG-Remediation)
+- [Operation IronSpine — Simulated LiteLLM Supply Chain Threat Hunt](https://github.com/Heera-V/IronSpine-LiteLLM-Supply-Chain-Threat-Hunt)
+
 ## ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/Heera-V/Vulnerability-Management-Program/tree/main)**
